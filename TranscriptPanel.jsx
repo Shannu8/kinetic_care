@@ -1,3 +1,6 @@
+
+
+
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { motion, AnimatePresence } from "framer-motion";
 import { Bot, User } from "lucide-react";
