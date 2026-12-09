@@ -1,6 +1,6 @@
 {
   "name": "ConversationLog",
-  "type": "object",
+  "type": "object"
   "properties": {
     "patient_id": {
       "type": "string",
